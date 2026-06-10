@@ -1,0 +1,38 @@
+site_name: Biblioteca Matemática Interactiva
+
+theme:
+  name: material
+  palette:
+    primary: indigo
+    accent: indigo
+  features:
+    - navigation.sections
+    - navigation.expand
+    - toc.integrate
+    - content.code.copy
+
+markdown_extensions:
+  - pymdownx.arithmatex:
+      generic: true
+  - pymdownx.superfences
+  - pymdownx.betterem
+  - pymdownx.caret
+  - pymdownx.tilde
+  - pymdownx.mark
+
+extra_javascript:
+  - https://cdnjs.cloudflare.com/ajax/libs/mathjs/11.8.0/math.js
+  - javascripts/mathjax.js
+  - https://unpkg.com/mathjax@3/es5/tex-mml-chtml.js
+  - js/determinantes.js
+
+nav:
+  - Inicio: index.md
+  - Álgebra Lineal:
+      - Inicio: algebra_lineal/index.md
+      - Calculadora de Determinantes: algebra_lineal/determinantes.md
+  - Cálculo: calculo/index.md
+  - Métodos Numéricos: metodos_numericos/index.md
+  - Investigación de Operaciones: investigacion_operaciones/index.md
+  - Estadística: estadistica/index.md
+  - Acerca de: acerca_de.md
